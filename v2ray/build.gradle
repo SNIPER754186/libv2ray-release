@@ -13,13 +13,8 @@ android {
 }
 
 publishing {
-    publications {
-        release(MavenPublication) {
-            groupId = 'com.github.SNIPER754186'
-            artifactId = 'libv2ray-release'
-            version = project.findProperty('version') ?: '1.0.1'
-
-            artifact('libs/libv2ray.aar')
+        singleVariant("release") {
+            withSourcesJar()
         }
     }
-}s
+}
