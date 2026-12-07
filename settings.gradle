@@ -1,0 +1,2 @@
+rootProject.name = 'libv2ray-release'
+include ':v2ray'

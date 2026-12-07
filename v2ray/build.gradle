@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.library'
+    id 'maven-publish'
+}
+
+android {
+    namespace 'com.libv2ray.wrapper'
+    compileSdk 35
+
+    defaultConfig {
+        minSdk 21
+    }
+}
+
+publishing {
+    publications {
+        release(MavenPublication) {
+            groupId = 'com.github.SNIPER754186'
+            artifactId = 'libv2ray-release'
+            version = project.findProperty('version') ?: '1.0.0'
+
+            artifact('libs/libv2ray.aar')
+        }
+    }
+}s
