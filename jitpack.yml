@@ -1,4 +1,4 @@
 jdk:
   - openjdk17
 install:
-  - ./gradlew :service:publishToMavenLocal
+  - ./gradlew :v2ray:publishToMavenLocal
